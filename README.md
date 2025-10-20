@@ -32,10 +32,10 @@ Ce projet a été imaginé pour apprendre les fondamentaux du développement web
 
 🛠️ Technologies utilisées
 
-- **Front-end :** React, TypeScript, Redux, TailwindCSS
-- **Back-end :** Node.js, NestJS, TypeScript, Socket.IO
-- **Base de données :** PostgreSQL
-- **DevOps :** Docker, GitHub Actions
+- **Front-end :** React, TypeScript, TailwindCSS
+- **Back-end :** Node.js, TypeScript, fastify, Nginx
+- **Base de données :** SQLite
+- **DevOps :** Docker
 
 ---
 
