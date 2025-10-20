@@ -45,21 +45,18 @@ Clone le projet :
 
 https://github.com/acanavat/transcendence.git
 
+Remplacer les valeurs et retirer les .template :
+
+leReste.env.template --> leReste.env
+
+ports.env.template   --> ports.env
 
 Lance toute la stack avec Docker :
 
 docker-compose up --build
 
 
-L’application sera accessible sur [http://localhost:8080](http://localhost:8080)  
-(Vérifie dans la doc si le port a changé !)
-
-🤝 Contribution
-
-Contributions et retours bienvenus !  
-- Fork le repo  
-- Crée une branche  
-- Fais une Pull Request 🚀
+L’application sera accessible sur [https://localhost:8080](http://localhost:8080)  
 
 ---
 
